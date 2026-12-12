@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eaf2ff">
+    <meta name="description" content="A client-side account creation flow demonstrating complex validation and dynamic DOM updates.">
+    <title>Create your account | Cognifyz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#/signup" aria-label="Cognifyz home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>cognifyz<span class="brand-dot">.</span></span>
+        </a>
+        <span class="header-note"><span class="status-dot"></span> A thoughtful start to something good</span>
+      </header>
+
+      <main class="main-content">
+        <aside class="company-panel" aria-labelledby="company-heading">
+          <p class="company-kicker"><span class="company-kicker-line"></span> A LITTLE ABOUT US</p>
+          <h2 id="company-heading">We help good ideas <span>find their shape.</span></h2>
+          <p class="company-description">Cognifyz brings strategy, design and technology together to make digital experiences clearer, more useful and ready for what comes next.</p>
+          <div class="company-focus" aria-label="Our focus areas">
+            <div class="focus-item"><span class="focus-number">01</span><span>Thoughtful strategy</span></div>
+            <div class="focus-item"><span class="focus-number">02</span><span>Human-centred design</span></div>
+            <div class="focus-item"><span class="focus-number">03</span><span>Technology with purpose</span></div>
+          </div>
+          <div class="company-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+            <p><strong>Start with a conversation.</strong><br>Build something that matters.</p>
+          </div>
+          <div class="company-orbit" aria-hidden="true"><span></span><i></i><b></b></div>
+        </aside>
+        <div id="app" class="app-panel" tabindex="-1" aria-live="polite"></div>
+      </main>
+
+      <footer class="site-footer">
+        <span>Made for curious minds.</span>
+        <span>Task 4 · Form validation &amp; dynamic UI</span>
+      </footer>
+    </div>
+  </body>
+</html>
